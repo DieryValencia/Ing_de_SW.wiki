@@ -1,3 +1,4 @@
+[senama](https://www.youtube.com/?app=desktop&hl=es)
 # **diagramas semana 1** 
 ##  ejercicio 1
 ![imagen](https://github.com/user-attachments/assets/ac2739a7-62a2-4f19-9ff0-c60e4de7fd14)
